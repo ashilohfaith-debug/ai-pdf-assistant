@@ -75,4 +75,4 @@ Whenever you deploy a Python app to the cloud, you must include a special file c
 ---
 
 ## License
-This project is open-source and available under the MIT License.
+This project is open-source and available under the [MIT License](https://github.com/ashilohfaith-debug/ai-pdf-assistant/blob/main/LICENSE).
