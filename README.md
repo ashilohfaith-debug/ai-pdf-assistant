@@ -24,6 +24,20 @@ https://github.com/user-attachments/assets/02ce20a6-2566-41ec-acaf-1dd0d82d9925
 
 ---
 
+## Project Structure
+
+```
+ai-pdf-assistant/
+├── .gitignore
+├── LICENSE
+├── README.md
+├── ai_website.py
+├── requirements.txt
+└── test_models.py
+```
+
+---
+
 ## Local Installation
 
 ### Prerequisites
